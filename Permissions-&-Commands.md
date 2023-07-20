@@ -1,1 +1,1 @@
-Permission & Commands
+PERMISSIONS & COMMANDS
