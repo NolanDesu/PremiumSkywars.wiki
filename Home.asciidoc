@@ -1,5 +1,0 @@
-Premium Skywars Wiki
-
-image::https://ibb.co/r2T3cqR
-
-I've made this wiki to help with setting up the [Premium Skywars](https://www.spigotmc.org/) plugin.
